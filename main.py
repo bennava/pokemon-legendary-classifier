@@ -1,6 +1,4 @@
 # Ben Nava
-# TAC 216
-# Final Project
 # This program compares the average Base Stat Total (BST) of two Pokémon Generations, chosen by the user. It also predicts whether a Pokémon is a legendary Pokémon based on its battle stats
 # BST is the sum of HP, Attack, Defense, Special Attack, Special Defense, and Speed ~ Offers a quick way to see a Pokémon's overall stat potential.
 
